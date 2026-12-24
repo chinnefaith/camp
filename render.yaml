@@ -1,7 +1,5 @@
-
 # CampBlazer Render Blueprint
 # One web service: Django + React + WebSockets
-
 services:
   - type: web
     name: chinnefaith-campblazer
@@ -24,19 +22,7 @@ services:
         value: ".onrender.com"
       - key: DATABASE_URL
         sync: false
-      - key: REDIS_URL
-        fromService:
-          type: keyvalue
-          name: campblazer-redis
-          property: connectionString
       - key: DEMO_PASSWORD
         generateValue: true
       - key: GUNICORN_WORKERS
-        value: "2"
-
-  # Redis: delivers live updates between the 2 server workers
-  - type: keyvalue
-    name: campblazer-redis
-    plan: free
-    region: singapore
-    ipAllowList: []
+        value: "1"
