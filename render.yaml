@@ -4,7 +4,7 @@
 
 services:
   - type: web
-    name: erahmae-campblazer-api
+    name: chinnefaith-campblazer
     runtime: python
     plan: free
     region: singapore
